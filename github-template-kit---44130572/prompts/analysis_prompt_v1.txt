@@ -1,0 +1,16 @@
+Review the aggregated appointment scheduling statistics below. Summarize the
+three most notable no-show patterns and propose three practical operational
+changes grounded in these figures. Draft exactly three friendly, general-purpose
+appointment reminder SMS templates. Keep each template under 160 characters.
+Do not include personal data, speculate about individual circumstances, or make
+causal claims. Follow the system instruction's non-medical restrictions.
+
+Return a JSON object with exactly three keys:
+- "pattern_summary": an array of exactly 3 plain-language strings
+- "sms_templates": an array of exactly 3 reminder strings
+- "operational_changes": an array of exactly 3 actionable strings
+
+Do not calculate any statistics; use only the supplied aggregated values.
+
+Aggregated statistics:
+{metrics_summary}

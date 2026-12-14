@@ -1,0 +1,26 @@
+Review the aggregated appointment scheduling statistics below. Summarize the
+three most notable no-show patterns and propose three practical operational
+changes grounded in these figures. Do not claim that an association proves
+causation. Draft exactly three friendly, general-purpose appointment reminder
+SMS templates. Each complete template MUST be no more than 145 characters,
+including any placeholder text, leaving room for later personalization without
+exceeding the 160-character SMS limit. Prefer short wording and avoid unnecessary
+punctuation.
+
+Use administrative scheduling language only. Do not give medical advice, describe
+or infer an individual's situation, or include any item on this banned list:
+diagnosis, diagnoses, treatment, treatments, symptom, symptoms, prescription,
+prescriptions, medication, medications, medicine, medicines, disease, diseases,
+illness, illnesses, therapy, therapies, infection, infections, disorder,
+disorders, syndrome, syndromes, prognosis, medical, clinical, health condition,
+checkup, wellness.
+
+Return a JSON object with exactly three keys:
+- "pattern_summary": an array of exactly 3 plain-language strings
+- "sms_templates": an array of exactly 3 reminder strings (each <= 145 characters)
+- "operational_changes": an array of exactly 3 actionable strings
+
+Do not calculate any statistics; use only the supplied aggregated values.
+
+Aggregated statistics:
+{metrics_summary}
