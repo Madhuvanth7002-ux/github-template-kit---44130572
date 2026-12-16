@@ -73,4 +73,4 @@ Live app: [Clinic Appointment No-Show Analyzer](https://madhuvanth7002-ux-github
 
 The deployment uses the repository-root `streamlit_app.py` launcher and root `requirements.txt`. This avoids dependency resolution issues with the app's nested folder name, which contains spaces.
 
-The Cloud app is deployed without a Groq API key. The local Pandas analysis works without it; to enable AI insights, add a rotated key privately in the app's Streamlit Secrets settings. Never commit `.env` or `secrets.toml`.
+AI insights require a Groq API key configured in the app's Streamlit Secrets settings. Keep the key there rather than in GitHub; local Pandas analysis does not require it.
