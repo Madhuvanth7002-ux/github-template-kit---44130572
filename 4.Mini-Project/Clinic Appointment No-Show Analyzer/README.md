@@ -67,3 +67,10 @@ The bundled dataset is selected by default when available. Groq features require
 See [`test-log.md`](test-log.md) for the test matrix and execution status. Twenty-two automated unit tests and Streamlit smoke checks passed; Groq failure cases were mocked, and no live Groq requests or prompt A/B results are claimed. Run the tests with `py -m unittest discover -s tests -v`. The v2 change has a stricter 145-character target and a larger explicit banned-word list, but its effect on generated outputs still needs to be measured with real test runs.
 
 **Live app:** Not deployed.
+## Streamlit Community Cloud
+
+Live app: [Clinic Appointment No-Show Analyzer](https://madhuvanth7002-ux-github-template-kit---44-streamlit-app-fcggbk.streamlit.app/).
+
+The deployment uses the repository-root `streamlit_app.py` launcher and root `requirements.txt`. This avoids dependency resolution issues with the app's nested folder name, which contains spaces.
+
+The Cloud app is deployed without a Groq API key. The local Pandas analysis works without it; to enable AI insights, add a rotated key privately in the app's Streamlit Secrets settings. Never commit `.env` or `secrets.toml`.
