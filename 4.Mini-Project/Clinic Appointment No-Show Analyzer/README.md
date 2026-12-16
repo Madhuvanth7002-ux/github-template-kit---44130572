@@ -69,7 +69,7 @@ See [`test-log.md`](test-log.md) for the test matrix and execution status. Twent
 **Live app:** See [Streamlit Community Cloud deployment](#streamlit-community-cloud) below.
 ## Streamlit Community Cloud
 
-Live app: [Clinic Appointment No-Show Analyzer](https://madhuvanth7002-ux-github-template-kit---44-streamlit-app-fcggbk.streamlit.app/).
+Live app: [Clinic Appointment No-Show Analyzer](https://clinic-appointment-no-show-analyzer.streamlit.app/).
 
 The deployment uses the repository-root `streamlit_app.py` launcher and root `requirements.txt`. This avoids dependency resolution issues with the app's nested folder name, which contains spaces.
 
